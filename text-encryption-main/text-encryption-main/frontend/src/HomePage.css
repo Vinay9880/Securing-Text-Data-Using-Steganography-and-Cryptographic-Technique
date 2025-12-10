@@ -1,0 +1,70 @@
+/* frontend/src/HomePage.css */
+
+.home-container {
+  display: flex;
+  min-height: 100vh;
+  background: url("https://cdn.pixabay.com/photo/2016/04/13/20/40/abstract-1329263_1280.jpg")
+    no-repeat center center/cover;
+  color: #fff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 2rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.85); /* glass overlay */
+  border-radius: 12px;
+  margin: 2rem;
+}
+
+.welcome-box {
+  margin-bottom: 3rem;
+}
+
+.welcome-title {
+  font-size: 3rem; /* larger */
+  font-weight: bold;
+  color: #000; /* black title */
+}
+
+.welcome-subtitle {
+  font-size: 2rem;
+  margin-top: 10px;
+  color: #731b1b;
+}
+
+/* Info cards */
+.info-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: black; /* black background */
+  border-radius: 12px;
+  padding: 2rem;
+  width: 300px;
+  color: white; /* white text */
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card h3 {
+  margin-bottom: 1rem;
+  color: #fff; /* white headings */
+}
+
+/* Footer */
+.footer {
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #333;
+}

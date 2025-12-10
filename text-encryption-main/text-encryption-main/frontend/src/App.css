@@ -1,0 +1,84 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* 🌄 Add your background image here */
+  background-image: url("aa.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Glassmorphism card effect */
+.auth-card {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 25px #00ffcc;
+  text-align: center;
+  width: 320px;
+  animation: glowPulse 2s infinite alternate;
+  backdrop-filter: blur(10px);
+}
+
+.auth-title {
+  color: #00ffcc;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 12px #00ffcc;
+}
+
+.auth-input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 6px;
+  background: #222;
+  color: #fff;
+  outline: none;
+  transition: 0.3s;
+}
+
+.auth-input:focus {
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+.auth-btn {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 12px;
+  background: #00ffcc;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  background: #00ffaa;
+  box-shadow: 0 0 15px #00ffaa;
+}
+
+.toggle-text {
+  margin-top: 1rem;
+  color: #aaa;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggle-text:hover {
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+@keyframes glowPulse {
+  from {
+    box-shadow: 0 0 10px #00ffcc;
+  }
+  to {
+    box-shadow: 0 0 25px #00ffaa;
+  }
+}

@@ -1,0 +1,57 @@
+/* frontend/src/Sidebar.css */
+
+/* Sidebar Container */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -220px; /* hidden by default */
+  width: 220px;
+  height: 100%;
+  background: #111;
+  color: #fff;
+  padding: 1.5rem;
+  transition: 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+.sidebar.open {
+  left: 0; /* slide in when open */
+}
+
+.logo {
+  color: #f6f9f9;
+  margin-bottom: 2rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 12px 0;
+  cursor: pointer;
+  font-size: 16px;
+  color: #f1f4f3;
+  transition: 0.2s;
+}
+
+.sidebar ul li:hover {
+  color: #eff2f1;
+
+}
+
+/* Hamburger Button */
+.hamburger {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  font-size: 28px;
+  color: #ebf1f0;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.hamburger:hover {
+  color: #f2f3f3;
+}
